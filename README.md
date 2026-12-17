@@ -3,7 +3,7 @@
 <p align="center"> A digital pet you feed by finishing your daily puzzles or streaks, with better web management. Add streaks like Wordle, Connections, or Krillion with a link and a drop time, mark them done, and keep Apollo happy. </p>
 
 <div align="center">
-<a href="https://hisol.netlify.app"> 
+<a href="https://apollostreak.netlify.app"> 
 <img src="https://img.shields.io/badge/%F0%9F%9A%80-Website-orange" alt="Website"> 
 </a> 
 <a href="https://github.com/Malaikalolz/Apollo/graphs/commit-activity"> 
