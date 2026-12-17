@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apollo</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+<meta name="claude:search" content="Apollo is a cute animated fire-spirit digital pet you feed by finishing daily puzzle streaks like Wordle. He has a happiness bar, blinks, yawns, scratches his head, talks in speech bubbles, walks around the page with a real walk cycle, looks hungry when streaks are undone, naps or relaxes when all are done, uses his phone, gets grumpy if poked awake, tells streak jokes, and picks a random streak for you, can be dragged and dropped, reacts to a wall light switch that toggles dark mode, tracks best streak records, and shows an orange GitHub-style activity grid of streaks completed per day. When every streak is done it rains fire for 14 seconds and he opens an umbrella. Each streak has a countdown to the next puzzle. Clean white, minimal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1 class="logo"><img class="lg-l" alt="Apollo" src="images/logo-light.webp"><img class="lg-d" alt="" aria-hidden="true" src="images/logo-dark.webp"></h1>
+<section class="stage">
+<div class="swp"><button class="sw" id="sw" aria-label="Light switch" aria-pressed="false"><i></i></button><small>LIGHTS</small></div>
+<div class="slot" id="slot">
+<div id="pet">
+<div class="bub" id="bub"></div>
+<div class="zs" id="zs" hidden><i>z</i><i>z</i><i>Z</i></div>
+<svg id="svg" viewBox="0 0 200 240" aria-label="Apollo the fire pet">
+<defs>
+<linearGradient id="gf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd36b"/><stop offset=".5" stop-color="#ffa63d"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf63"/><stop offset="1" stop-color="#ff9d3a"/></linearGradient>
+</defs>
+<ellipse cx="100" cy="228" rx="44" ry="6" fill="#000" opacity=".07"/>
+<g id="flip">
+<g id="legL"><ellipse class="st" cx="82" cy="206" rx="12" ry="16" fill="#ffae42"/></g>
+<g id="legR"><ellipse class="st" cx="118" cy="206" rx="12" ry="16" fill="#ffae42"/></g>
+<g id="torso">
+<g id="tail"><path class="st" d="M136 198 Q164 194 168 168 Q150 176 134 182Z" fill="#ff8a3d"/></g>
+<ellipse id="bodye" class="st" cx="100" cy="170" rx="38" ry="34" fill="url(#gb)"/>
+<path d="M100 172 m-6 0 a6 6 0 1 1 6 6 a3 3 0 1 1 -3 -3" fill="none" stroke="#ffe9a8" stroke-width="2.2" stroke-linecap="round"/>
+<g id="flame">
+<path class="st" d="M52 82 Q38 62 46 46 Q60 60 64 74Z" fill="#ff8a3d"/>
+<path class="st" d="M148 82 Q162 62 154 46 Q140 60 136 74Z" fill="#ff8a3d"/>
+<path class="st" d="M100 4 C108 30 122 40 138 58 C152 74 156 92 150 112 C144 134 124 146 100 146 C76 146 56 134 50 112 C44 92 48 74 62 58 C78 40 92 30 100 4Z" fill="url(#gf)"/>
+<path d="M92 36 Q102 48 98 62 Q90 54 92 36Z" fill="#ffe08a" opacity=".6"/>
+</g>
+<g id="face">
+<ellipse cx="100" cy="106" rx="41" ry="34" fill="#ffd770"/>
+<g class="bags" fill="#a0699e"><ellipse cx="82" cy="115" rx="9" ry="3.5"/><ellipse cx="118" cy="115" rx="9" ry="3.5"/></g><ellipse cx="66" cy="116" rx="8" ry="5" fill="#ff7a5a" opacity=".4"/><ellipse cx="134" cy="116" rx="8" ry="5" fill="#ff7a5a" opacity=".4"/>
+<g transform="translate(82,100)"><g class="iris"><circle r="11" fill="#38a0ee"/><circle r="6" fill="#14468f"/><circle cx="-3.5" cy="-4" r="3.5" fill="#fff"/><circle cx="3" cy="3" r="1.6" fill="#fff"/></g><g class="lid"><rect x="-13" y="-13" width="26" height="26" rx="10" fill="#ffd770"/><line x1="-11" y1="12" x2="11" y2="12" stroke="#b4552b" stroke-width="2.5" stroke-linecap="round"/></g></g>
+<g transform="translate(118,100)"><g class="iris"><circle r="11" fill="#38a0ee"/><circle r="6" fill="#14468f"/><circle cx="-3.5" cy="-4" r="3.5" fill="#fff"/><circle cx="3" cy="3" r="1.6" fill="#fff"/></g><g class="lid"><rect x="-13" y="-13" width="26" height="26" rx="10" fill="#ffd770"/><line x1="-11" y1="12" x2="11" y2="12" stroke="#b4552b" stroke-width="2.5" stroke-linecap="round"/></g></g>
+<path id="bL" d="M70 80 L92 80" stroke="#b4552b" stroke-width="3" stroke-linecap="round"/>
+<path id="bR" d="M108 80 L130 80" stroke="#b4552b" stroke-width="3" stroke-linecap="round"/>
+<path id="mouth" stroke="#b4552b" stroke-width="2.8" stroke-linecap="round" d="M88 120 Q100 131 112 120" fill="none"/>
+</g>
+<g id="armL"><ellipse class="st" cx="57" cy="168" rx="9" ry="18" fill="#ffae42" transform="rotate(12 57 168)"/></g>
+<g id="armR"><ellipse class="st" cx="143" cy="168" rx="9" ry="18" fill="#ffae42" transform="rotate(-12 143 168)"/></g>
+<g id="phone"><rect x="88" y="150" width="24" height="36" rx="5" fill="#333" stroke="#111" stroke-width="2"/><rect class="screen" x="91" y="154" width="18" height="26" rx="2" fill="#8fd3ff"/></g>
+<g id="mug"><g transform="translate(158,172)"><rect x="-8" y="-9" width="16" height="18" rx="3" fill="#fff" stroke="#8b5e3c" stroke-width="2.2"/><path d="M8 -4 q7 1 0 9" fill="none" stroke="#8b5e3c" stroke-width="2.2"/><rect x="-6" y="-7" width="12" height="4" fill="#6b3f1d"/><path class="steam" d="M-3 -12 q-3 -4 0 -7 M3 -12 q-3 -4 0 -7" stroke="#bbb" fill="none" stroke-width="1.6" stroke-linecap="round"/></g></g>
+<g id="plate"><ellipse cx="100" cy="184" rx="32" ry="8" fill="#fff" stroke="#d6d6d6" stroke-width="2"/><text x="100" y="182" font-size="26" text-anchor="middle">🍝</text></g>
+<g id="umb"><line x1="152" y1="-6" x2="152" y2="120" stroke="#8b5e3c" stroke-width="3" stroke-linecap="round"/><path d="M55 -6 Q120 -62 185 -6 Q169 -14 153 -6 Q137 -14 120 -6 Q103 -14 87 -6 Q71 -14 55 -6Z" fill="#ff5a5f" stroke="#b8323a" stroke-width="2.5"/><path d="M120 -6 Q108 -34 92 -34 M120 -6 Q132 -34 148 -34" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/><circle cx="152" cy="120" r="7" fill="#ffae42" stroke="#d4622e" stroke-width="2.5"/></g>
+</g>
+</g>
+</svg>
+</div>
+</div>
+<div class="name">Apollo</div>
+<div class="say" id="say"></div>
+<div class="hap"><span>♥ Happiness</span><div class="hb"><i id="hf"></i></div><b id="hp"></b></div>
+<button class="petBtn" id="petBtn">Pet Apollo</button><button class="petBtn" id="pickBtn">🎲 Pick a Streak</button>
+</section>
+<button class="addBig" id="addBtn"><b>+</b> Add a streak</button>
+<div class="form" id="form">
+<div class="chips" id="chips"></div>
+<input id="fn" placeholder="Name (e.g. Wordle)" maxlength="30">
+<input id="fu" placeholder="Link (https://…)" inputmode="url">
+<label for="fh">New puzzle drops at (your local time)</label>
+<div class="tp"><select id="fh" aria-label="Hour"></select><b>:</b><select id="fmn" aria-label="Minute"></select><select id="fap" aria-label="AM or PM"><option>AM</option><option>PM</option></select></div>
+<div class="fmsg" id="fmsg"></div><button class="save" id="save">Add streak</button>
+</div>
+<div id="list"></div>
+<div class="act"><b>Activity</b><div class="heat" id="heat"></div><div class="hcap" id="hcap"></div><div class="lg">Less <i class="c"></i><i class="c l1"></i><i class="c l2"></i><i class="c l3"></i><i class="c l4"></i> More</div></div>
+<div class="foot">Saved automatically in this browser</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
