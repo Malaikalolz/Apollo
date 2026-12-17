@@ -34,6 +34,25 @@
 </p>
 </div>
 </div>
+
+</div>
+
+
+## 📜 Introduction
+
+Apollo is your daily streak manager that works as a web streak pet, easily accessible. You can add any link to any streak, and Apollo will remind you daily, so you don't need to open multiple web browsers or keep a bookmark folder with all your streaks. Apollo is changing college students' and students' mornings by feeding Apollo daily. There's a dedicated activity section that shows how many streaks you've completed.
+
+1. Adapts to the user's time zone and resets time
+2. Keeps track of your streaks
+3. Cute and friendly neighborhood fire pet
+
+</div>
+</div>
+
+## 🔎 Philosophy
+We believe that you shouldn't have 20 tabs running or bookmarked for each day just to know where your streaks are; Apollo is an efficient task/streak manager that does the major job of storing your streaks in one single place without ever needing those websites that have 'every daily game' but are not customizable to you.
+</div>
+</div>
 </div>
 
 ## 🎚️ Features
@@ -48,8 +67,6 @@
 </div>
 </div>
 
-## ⌛️ Run it
-Open `index.html` in a browser. No build step and no dependencies.
 
 </div>
 
@@ -57,6 +74,21 @@ Open `index.html` in a browser. No build step and no dependencies.
 
 Acess Apollo with the link bellow 👉 <a href="https://apollostreak.netlify.app/">Acess Live Website Here</a>
 </div>
+
+## 🗺️ Roadmap
+>Keep in mind these are not official, only possibilities
+</div>
+
+If Apollo goes mainstream, it will start getting new implementations, such as color changes based on streak longevity. Apollo has customizable clothes and accessories. Apollo also has weather-adjustable reactions planned for the future, plus more jokes to come. New logo versions are also being considered for Apollo.
+
+## 🧶 Mascot (Apollo)
+<div>
+<img src="https://github.com/user-attachments/assets/b9e3b7d1-1d4c-4b0d-944a-fe6c8ba774ff" width="250">
+</div>
+
+>We chose Apollo because it best embodies a streak like a fire pet; Apollo has over 400+ idle animations and hidden animations if you stay long enough.
+
+
 
 </div>
 
@@ -73,7 +105,8 @@ Acess Apollo with the link bellow 👉 <a href="https://apollostreak.netlify.app
 </div>
 </div>
 </div>
-## Tests
+
+## 🧪 Tests
 ```
 npm install
 npm test
@@ -86,6 +119,6 @@ The suite loads the page in a simulated browser with a fake clock and checks dup
 
 ## 📝 License 
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT](https://choosealicense.com/licenses/mit/) License.
 
 
