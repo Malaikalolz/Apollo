@@ -53,6 +53,13 @@ Open `index.html` in a browser. No build step and no dependencies.
 
 </div>
 
+## 🔥 Access Apollo
+
+Acess Apollo with the link bellow 👉 <a href="https://apollostreak.netlify.app/">Acess Live Website Here</a>
+</div>
+
+</div>
+
 ## Files
 | File | Language | What it holds |
 | --- | --- | --- |
@@ -81,5 +88,4 @@ The suite loads the page in a simulated browser with a fake clock and checks dup
 
 This project is licensed under the MIT License.
 
-## Publish with GitHub Pages
-Settings → Pages → deploy from the `main` branch, root folder.
+
