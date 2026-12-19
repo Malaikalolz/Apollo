@@ -45,4 +45,21 @@
 <img src="https://github.com/user-attachments/assets/e5535083-e9e4-4151-be22-d8f3acaa1e50" width="250">
 </div>
 
->A part of the customizable concept personality: bubbly and charming. If the user likes certain personality concepts more, add animations and hearts rather than the OG Apollo concept. Open name ideas! 
+>A part of the customizable concept personality: bubbly and charming. If the user likes certain personality concepts more, add animations and hearts rather than the OG Apollo concept. Open name ideas!
+
+
+
+<div>
+
+  
+</div>
+
+
+## 📁 Customizables!
+| Color | Name | Personality |
+| --- | --- | --- |
+| Purple | N/A | after 50+ streak days you unlock apollo but purple |
+| Teal | N/A | Nonchalant version of Apollo, chill type, fewer animations, > dommscrolling |
+| Pink | N/A | Bubbly, more lively version, more animations than the basics... |
+
+
