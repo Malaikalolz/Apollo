@@ -55,7 +55,7 @@
 </div>
 
 
-## 📁 Customizables!
+## 📁 Customizable Apollo Skins!
 | Color | Name | Personality |
 | --- | --- | --- |
 | Purple | N/A | after 50+ streak days you unlock apollo but purple |
