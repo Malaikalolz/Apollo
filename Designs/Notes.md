@@ -57,7 +57,7 @@
 
 
 
-## 📁 Customizable Apollo Skins!
+## 📁 Apollo Skins (Future & Current)!
 | Color | Name | Personality |
 | --- | --- | --- |
 | Original | Apollo | Original simple Apollo that is 100% official |
