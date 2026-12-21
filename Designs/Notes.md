@@ -18,7 +18,7 @@
 
 >This is the original Apollo with more than 400+ personal and iconic animations. This Apollo is currently the only one that's official and used throughout the website
 
-#  👾 Purple Apollo (No name)
+#  👾 Purple Apollo (Apollo Max)
 
 <div>
   <img src="https://github.com/user-attachments/assets/842144df-817d-45a8-b127-f42394fd09f8" width="280" height="280">
@@ -60,7 +60,8 @@
 ## 📁 Customizable Apollo Skins!
 | Color | Name | Personality |
 | --- | --- | --- |
-| Purple | N/A | after 50+ streak days you unlock apollo but purple |
+| Original | Apollo | Original simple Apollo that is 100% official |
+| Purple | Apollo Max | after 50+ streak days, you unlock Apollo but purple |
 | Teal | N/A | Nonchalant version of Apollo, chill type, fewer animations, > dommscrolling |
 | Pink | N/A | Bubbly, more lively version, more animations than the basics... |
 
